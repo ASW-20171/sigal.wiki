@@ -1,1 +1,1 @@
-Welcome to the SIGECOM wiki!
+Sistema de Gestión Comercial
